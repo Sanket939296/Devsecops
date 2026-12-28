@@ -1,7 +1,7 @@
 name: Enterprise Production CD Pipeline
 
 on:
-  workflow_dispatch:
+  workflow_dispatcch:
 
 permissions:
   contents: read
